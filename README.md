@@ -4,6 +4,8 @@
 
 🇫🇷 Moteur de recherche de recettes écrit en JavaScript, sans framework.
 
+<p dir="rtl">🇸🇦 محرك بحث عن وصفات الطبخ مكتوب بلغة JavaScript دون أي إطار عمل.</p>
+
 ## Features
 
 - Search in names, ingredients and descriptions
